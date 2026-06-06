@@ -1,0 +1,6 @@
+{
+  "name": "Rajshahi University Banking and Insurance Forum",
+  "description": "Official portal of Rajshahi University Banking and Insurance Forum (RUBIF), offering student support, membership management, and club news.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
